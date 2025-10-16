@@ -1,0 +1,17 @@
+{
+  "name": "neuroinsilico-mvp",
+  "created_files": [
+    "environment.yml",
+    "README.md",
+    "Snakefile",
+    "data/raw/metabolomics.csv",
+    "data/raw/metadata.csv",
+    "data/integrated/omics_combined.csv",
+    "notebooks/poc_metabolomics.ipynb",
+    "scripts/preprocess.py",
+    "scripts/integrate_omics.py",
+    "scripts/train_models.py",
+    "scripts/explain_model.py",
+    "docs/pilot_protocol.docx"
+  ]
+}
